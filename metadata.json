@@ -1,0 +1,5 @@
+{
+  "name": "AI Exam Analysis for Teachers",
+  "description": "An AI-powered tool to help teachers extract and classify exam questions from text or PDF files based on Bloom's Taxonomy. Analyzed results, along with the original PDF, can be saved to a dedicated folder in your Google Drive.",
+  "requestFramePermissions": []
+}
